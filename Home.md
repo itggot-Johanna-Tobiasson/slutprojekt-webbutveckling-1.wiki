@@ -1,63 +1,71 @@
-# v. 16
-### Mål
-Klart med layout och hitta bilder
-### Lektionstillfälle 20 april
+## v. 16
+### Mål vecka
+Klart med layout och hitta bilder till photoshop
+### Mål lektionstillfälle 20 april
 Skissa på layout och gridsystem
 
 ## v. 17
 
 ### Mål Vecka
-
-###  Mål lektionstillfälle 27 april
+Gör första sidan och photoshop
+### Mål lektionstillfälle 27 april
+Börja på första sidan
 
 ## v. 18
 
-### Mål
+### Mål vecka
 
-### Lektionstillfälle 4 maj
+### Mål lektionstillfälle 4 maj
+
 
 ## v. 19
 
-### Mål
+### Mål vecka
 
 ### Lektionstillfälle ingen 
 
+
 ## v. 20
 
-### Mål
+### Mål vecka
 
-### Lektionstillfälle 18 maj
+### Mål lektionstillfälle 18 maj
+
 
 ## v. 21
 
-### Mål
+### Mål vecka
 
-### Lektionstillfälle 25 maj
+### Mål lektionstillfälle 25 maj
+
 
 ## 18-04-20
-### Vad gick har du gjort? 
+### Vad har du gjort? 
 
 ### Vad gick mindre bra/vad var svårt?
 
-### vad ska du göra nästa gång?
+### Vad ska du göra nästa gång?
+
 
 ## 18-04-27
-### Vad gick har du gjort? 
+### Vad har du gjort? 
 
 ### Vad gick mindre bra/vad var svårt?
 
-### vad ska du göra nästa gång?
+### Vad ska du göra nästa gång?
+
 
 ## 18-05-04
-### Vad gick har du gjort? 
+### Vad har du gjort? 
 
 ### Vad gick mindre bra/vad var svårt?
 
-### vad ska du göra nästa gång?
+### Vad ska du göra nästa gång?
+
 
 ## 18-04-18
-### Vad gick har du gjort? 
+### Vad har du gjort? 
 
 ### Vad gick mindre bra/vad var svårt?
 
-### vad ska du göra nästa gång?
+### Vad ska du göra nästa gång?
