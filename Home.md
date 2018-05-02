@@ -41,7 +41,7 @@ Var helt klar med sidan och fixa småsaker
 
 ## 18-04-20
 ### Vad har du gjort? 
-Ja har gjort mina layouter och gridsystem för telefonen. 
+Jag har gjort mina layouter och gridsystem för telefonen. 
 ### Vad gick mindre bra/vad var svårt?
 Det var svårt att komma på hur min sida skall se ut.
 ### Vad ska du göra nästa gång?
@@ -49,11 +49,12 @@ Jag ska skriva min planering och skissa klart de andra layouterna för datorn
 
 ## 18-04-27
 ### Vad har du gjort? 
-
+Jag har skissat klart allt och börjat med stasis
 ### Vad gick mindre bra/vad var svårt?
-
+Jag gjorde inte mycket under lektionen vilket inte var bra.
 ### Vad ska du göra nästa gång?
-
+* Jag ska skärpa till mig och börja kolla bilder över hur min header ska se ut. 
+* Jag behöver även ändra i min planering över hur jag ska dela upp mitt arbete.
 
 ## 18-05-04
 ### Vad har du gjort? 
