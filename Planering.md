@@ -23,7 +23,7 @@ Skissa på layout och gridsystem
 ### Mål Vecka
 Gör första sidan på både telefonen och datorn
 ### Mål lektionstillfälle 27 april
-Börja på första sidan
+
 
 ## v. 18
 
@@ -34,7 +34,7 @@ Gör andra sidan på både telefonen och datorn
 ## v. 19
 
 ### Mål vecka
-Gör tredje sidan på både telefonen och datorn
+Gör layouten för alla sidor och försöka att fixa main för de andra sidorna.
 ### Lektionstillfälle ingen 
 
 
