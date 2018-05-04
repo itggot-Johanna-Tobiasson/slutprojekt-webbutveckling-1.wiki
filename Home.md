@@ -1,44 +1,3 @@
-## v. 16
-### Mål vecka
-Klart med layout och hitta bilder till photoshop
-### Mål lektionstillfälle 20 april
-Skissa på layout och gridsystem
-
-## v. 17
-
-### Mål Vecka
-Gör första sidan på både telefonen och datorn
-### Mål lektionstillfälle 27 april
-Börja på första sidan
-
-## v. 18
-
-### Mål vecka
-Gör andra sidan på både telefonen och datorn
-### Mål lektionstillfälle 4 maj
-
-
-## v. 19
-
-### Mål vecka
-Gör tredje sidan på både telefonen och datorn
-### Lektionstillfälle ingen 
-
-
-## v. 20
-
-### Mål vecka
-Photoshop
-### Mål lektionstillfälle 18 maj
-Photoshop
-
-## v. 21
-
-### Mål vecka
-Var helt klar med sidan och fixa småsaker
-### Mål lektionstillfälle 25 maj
-
-
 ## 18-04-20
 ### Vad har du gjort? 
 Jag har gjort mina layouter och gridsystem för telefonen. 
@@ -58,11 +17,12 @@ Jag gjorde inte mycket under lektionen vilket inte var bra.
 
 ## 18-05-04
 ### Vad har du gjort? 
-
+* Jag har gjort om i mina skisser och lagt upp dem i misc mappen
+* Jag har även börjat kolla upp lite bilder för att kunna photshopa senare 
 ### Vad gick mindre bra/vad var svårt?
-
+Precis som förra lektionen känns det som att jag inte fick mycket gjort. Det leder till att jag behöver jobba hemma.
 ### Vad ska du göra nästa gång?
-
+Jag ska börja med layouten för alla sidor och göra den färdig. Det kommer jag att göra hemma.
 
 ## 18-05-18
 ### Vad har du gjort? 
