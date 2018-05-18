@@ -26,10 +26,12 @@ Jag ska börja med layouten för alla sidor och göra den färdig. Det kommer ja
 
 ## 18-05-18
 ### Vad har du gjort? 
-
+* Jag har fixat layouterna och gridsystemen för varje sida förutom för desktop. 
+* Jag har fixat menyn för desktop
 ### Vad gick mindre bra/vad var svårt?
-
+* Min meny med javascript vill inte fungera och jag vet inte vad jag ska göra åt det så nästa lektion måste jag fråga om det (inte nästa tillfälle)
 ### Vad ska du göra nästa gång?
+Jag ska göra första sidan senare idag.
 
 ## 18-05-25
 ### Vad har du gjort? 
