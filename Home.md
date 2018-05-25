@@ -53,9 +53,11 @@ Jag ska göra första sidan senare idag.
 
 ## 18-05-25
 ### Vad har du gjort? 
-* Jag har fixat så att menyn funkar. Jag har fixat media men inte satt in något gridsystem. Så det finns nästan inget på desktio. Jag har även fixat att menyn funderar endast på mobilen och inte på desktop eftersom jag vill ha alternativen framme. 
+* Första gången: Jag har fixat så att menyn funkar. Jag har fixat media men inte satt in något gridsystem. Så det finns nästan inget på desktio. Jag har även fixat att menyn funderar endast på mobilen och inte på desktop eftersom jag vill ha alternativen framme. 
+* Andra gången: Jag har fixat första och andra sidan för både desktop och mobilen. 
 ### Vad gick mindre bra/vad var svårt?
-Allt var jobbigt. Inget ville fungera men jag fixade det med hjälp sedan. Sedan var det olyckligt att problemet med menyn var att jag hade glömt ett "=".
+* Första gången: Allt var jobbigt. Inget ville fungera men jag fixade det med hjälp sedan. Sedan var det olyckligt att problemet med menyn var att jag hade glömt ett "=".
+* Andra gången: Jag fick problem när jag skulle anpassa bilderna för desktop med det löste sig tillslut.
 ### Vad ska du göra nästa gång?
-* Jag ska photoshopa.
-* Få allt att fungera till desktop.
+* Första gången: Jag ska photoshopa. Få allt att fungera till desktop.
+* Andra gången: Jag måste photoshopa de sista bilderna och så får jag se ifall jag hinner ändra loggan till en ljusare färg och göra så att de läggs i lagermaskar.
