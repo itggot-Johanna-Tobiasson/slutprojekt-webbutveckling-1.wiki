@@ -33,9 +33,29 @@ Jag ska börja med layouten för alla sidor och göra den färdig. Det kommer ja
 ### Vad ska du göra nästa gång?
 Jag ska göra första sidan senare idag.
 
+## 18-05-23
+### Vad har du gjort? 
+* Jag har gjort den alla loggor för de olika sidorna
+### Vad gick mindre bra/vad var svårt?
+* Jag tycker att photoshop är jättejobbigt och jag förstår mig typ inte på programmen
+### Vad ska du göra nästa gång?
+* Först och främst ska jag kolla på hur man hanterar photoshop.
+* Jag skall göra klart första alla sidor.
+
+## 18-05-24
+### Vad har du gjort? 
+* Jag har gjort klart första sidan.
+* Jag har kollat på videos och lärt mig lite mer om hur photoshop fungerar vilket gjorde det mycket enklare att jobba med programmet... surprise.
+### Vad gick mindre bra/vad var svårt?
+* Jag behövde göra om bilderna flera gånger för att få alla bilder rätt.
+### Vad ska du göra nästa gång?
+* Jag ska göra alla andra sidor.
+
 ## 18-05-25
 ### Vad har du gjort? 
-
+* Jag har fixat så att menyn funkar. Jag har fixat media men inte satt in något gridsystem. Så det finns nästan inget på desktio. Jag har även fixat att menyn funderar endast på mobilen och inte på desktop eftersom jag vill ha alternativen framme. 
 ### Vad gick mindre bra/vad var svårt?
-
+Allt var jobbigt. Inget ville fungera men jag fixade det med hjälp sedan. Sedan var det olyckligt att problemet med menyn var att jag hade glömt ett "=".
 ### Vad ska du göra nästa gång?
+* Jag ska photoshopa.
+* Få allt att fungera till desktop.
