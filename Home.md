@@ -55,9 +55,12 @@ Jag ska göra första sidan senare idag.
 ### Vad har du gjort? 
 * Första gången: Jag har fixat så att menyn funkar. Jag har fixat media men inte satt in något gridsystem. Så det finns nästan inget på desktio. Jag har även fixat att menyn funderar endast på mobilen och inte på desktop eftersom jag vill ha alternativen framme. 
 * Andra gången: Jag har fixat första och andra sidan för både desktop och mobilen. 
+* Tredje gången: Jag har hunnit fixa nästan allt. Det enda som jag inte lyckades fixa var små grejer som hade varit extra och sedan skulle jag photoshoppat mer bilder för sidan "Album"
 ### Vad gick mindre bra/vad var svårt?
 * Första gången: Allt var jobbigt. Inget ville fungera men jag fixade det med hjälp sedan. Sedan var det olyckligt att problemet med menyn var att jag hade glömt ett "=".
 * Andra gången: Jag fick problem när jag skulle anpassa bilderna för desktop med det löste sig tillslut.
+* Tredje gången: Tidspressen var jobbig och jag kan knappast tänka när jag blir stressad, vilket leder till att jag bara stirrar på skärmen.
 ### Vad ska du göra nästa gång?
 * Första gången: Jag ska photoshopa. Få allt att fungera till desktop.
 * Andra gången: Jag måste photoshopa de sista bilderna och så får jag se ifall jag hinner ändra loggan till en ljusare färg och göra så att de läggs i lagermaskar.
+* Tredje gången: Nu kan jag inte göra något mer eftersom jag lämnat in men jag hade behövt fixa sista sidan och få bilder med mer avancerad photoshop. Sedan skulle jag även fixat så att desktop hade haft en footer med facebook- och instakontot bredvid varandra. Inte under den andra.
